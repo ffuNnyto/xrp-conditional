@@ -1,0 +1,29 @@
+{
+    "name": "xrp-conditional",
+    "version": "1.0.0",
+    "description": "Generate XRP Ledger PREIMAGE-SHA-256 crypto conditions and fulfillments for escrows",
+    "main": "dist/XRPConditional.js",
+    "types": "dist/XRPConditional.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "test": "vitest"
+    },
+    "keywords": [
+        "xrp",
+        "ripple",
+        "escrow",
+        "crypto-conditions",
+        "preimage-sha-256"
+    ],
+    "author": "https://github.com/ffuNnyto",
+    "homepage": "https://github.com/ffuNnyto/xrp-conditional",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ffuNnyto/xrp-conditional"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^5.3.3",
+        "vitest": "^1.5.0"
+    }
+}
