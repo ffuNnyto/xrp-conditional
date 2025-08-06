@@ -19,7 +19,7 @@
     "homepage": "https://github.com/ffuNnyto/xrp-conditional",
     "repository": {
         "type": "git",
-        "url": "https://github.com/ffuNnyto/xrp-conditional"
+        "url": "git+https://github.com/ffuNnyto/xrp-conditional.git"
     },
     "license": "MIT",
     "devDependencies": {

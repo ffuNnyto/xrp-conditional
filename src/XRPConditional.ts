@@ -6,7 +6,11 @@ export class XRPConditional {
     }
 
     async sha256(data: Uint8Array): Promise<Uint8Array> {
-        const hashBuffer = await self.crypto.subtle.digest("SHA-256", data);
+        const buffer = new ArrayBuffer(data.byteLength);
+        const view = new Uint8Array(buffer);
+        view.set(data.subarray(data.byteOffset, data.byteOffset + data.byteLength));
+
+        const hashBuffer = await self.crypto.subtle.digest("SHA-256", buffer);
         return new Uint8Array(hashBuffer);
     }
 
